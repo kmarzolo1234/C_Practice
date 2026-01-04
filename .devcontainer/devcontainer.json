@@ -1,0 +1,6 @@
+{
+    "name": "C Practice Dev Container",
+    "build": {
+        "dockerfile": "../Dockerfile"
+    }
+}
